@@ -1,0 +1,4 @@
+Timestamp,Predictions,SensorValue
+2026-02-06 14:00:00,brick_2x4,450
+2026-02-06 14:00:05,plate_1x2,120
+2026-02-06 14:00:10,technic_beam,300

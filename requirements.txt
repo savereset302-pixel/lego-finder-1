@@ -1,0 +1,7 @@
+roboflow
+pyserial
+opencv-python
+python-dotenv
+pandas
+matplotlib
+seaborn

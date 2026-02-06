@@ -1,0 +1,14 @@
+# Virtual Environment
+venv/
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Data and Logs
+*.log
+analysis/test_data.csv (if user wants to keep it in repo, maybe not ignore, but usually raw data is ignored)
+
+# OS Files
+.DS_Store
